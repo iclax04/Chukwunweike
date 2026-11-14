@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
         {
           name: "description",
           content:
-            "iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Google Pixel, PS5 controllers, AirPods, and Apple Watch at Shop 3, City View Mall, Nnebisi Road, Asaba. Ask on WhatsApp. No prices listed online.",
+            "iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Samsung Galaxy Fold 7, Google Pixel, PS5 controllers, AirPods, and Apple Watch at Shop 3, City View Mall, Nnebisi Road, Asaba. Ask on WhatsApp. No prices listed online.",
         },
       ],
       links: [
@@ -128,7 +128,7 @@ function Home() {
               Welcome to Chukwunweike
             </h1>
             <p className="mt-4 text-base text-muted sm:text-lg">
-              A straightforward shop for iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Google Pixel, PS5 controllers, AirPods, and Apple Watch. Nothing is priced on this page — send a WhatsApp and we will tell you what is available.
+              A straightforward shop for iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Samsung Galaxy Fold 7, Google Pixel, PS5 controllers, AirPods, and Apple Watch. Nothing is priced on this page — send a WhatsApp and we will tell you what is available.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <a
@@ -236,7 +236,7 @@ function Home() {
                 shelf before you make the trip.
               </p>
               <p className="mt-3 text-muted">
-                We carry iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Google Pixel phones, PS5 controllers, AirPods, and Apple Watch. Come in and look, or send a WhatsApp first.
+                We carry iPhone 18 Pro Max, iPhone 16 Pro Max, iPhone 17 Air, Samsung Galaxy Fold 7, Google Pixel phones, PS5 controllers, AirPods, and Apple Watch. Come in and look, or send a WhatsApp first.
               </p>
             </div>
             <img

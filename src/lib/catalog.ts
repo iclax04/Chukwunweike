@@ -1,4 +1,4 @@
-export type Category = "iphone" | "google" | "playstation" | "gadgets";
+export type Category = "iphone" | "samsung" | "google" | "playstation" | "gadgets";
 
 export type Product = {
   id: string;
@@ -12,6 +12,7 @@ export type Product = {
 export const CATEGORIES: { id: "all" | Category; label: string }[] = [
   { id: "all", label: "All" },
   { id: "iphone", label: "iPhone" },
+  { id: "samsung", label: "Samsung" },
   { id: "google", label: "Google" },
   { id: "playstation", label: "PlayStation" },
   { id: "gadgets", label: "Gadgets" },
@@ -41,6 +42,14 @@ export const PRODUCTS: Product[] = [
     blurb: "iPhone 17 Air, boxed and ready. Ask us what is in stock today.",
     image: "/catalog/iphone-17-air.jpg",
     note: "Air",
+  },
+  {
+    id: "galaxy-fold-7",
+    name: "Samsung Galaxy Fold 7",
+    category: "samsung",
+    blurb: "Galaxy Z Fold7, boxed. Ask which colour is on the shelf.",
+    image: "/catalog/galaxy-fold-7.jpg",
+    note: "Samsung",
   },
   {
     id: "google-pixel",
