@@ -121,8 +121,8 @@ function Home() {
       </header>
 
       <main id="top">
-        <section className={`${shell} py-10 md:py-14 lg:py-16`}>
-          <div>
+        <section className="py-10 md:py-14 lg:py-16">
+          <div className={shell}>
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">Asaba · City View Mall</p>
             <h1 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
               Welcome to Chukwunweike
@@ -151,7 +151,7 @@ function Home() {
           <img
             src="/catalog/welcome.jpg"
             alt="AirPods Max on display under the Chukwunweike sign"
-            className="mt-8 block h-auto w-full rounded-card border border-line"
+            className="mt-8 block h-auto w-full"
           />
         </section>
 
@@ -227,8 +227,8 @@ function Home() {
         </section>
 
         <section id="about" className="border-t border-line bg-card">
-          <div className={`${shell} py-12 md:py-16`}>
-            <div>
+          <div className="py-12 md:py-16">
+            <div className={shell}>
               <h2 className="font-serif text-3xl text-ink">A straightforward shop</h2>
               <p className="mt-3 text-muted">
                 We are a neighbourhood phone shop in Asaba. Come in, look at the phones, and leave with
@@ -242,7 +242,7 @@ function Home() {
             <img
               src="/catalog/headphones-keyboards.jpg"
               alt="AirPods Max and iPad Magic Keyboard boxes on the counter"
-              className="mt-8 block h-auto w-full rounded-card border border-line"
+              className="mt-8 block h-auto w-full"
             />
           </div>
         </section>
