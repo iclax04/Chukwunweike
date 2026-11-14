@@ -121,7 +121,7 @@ function Home() {
       </header>
 
       <main id="top">
-        <section className={`${shell} grid items-center gap-8 py-10 md:py-14 lg:grid-cols-2 lg:py-16`}>
+        <section className={`${shell} grid items-center gap-8 py-10 md:grid-cols-2 md:py-14 lg:py-16`}>
           <div>
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">Asaba · City View Mall</p>
             <h1 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
@@ -151,7 +151,7 @@ function Home() {
           <img
             src="/catalog/welcome.jpg"
             alt="AirPods Max on display under the Chukwunweike sign"
-            className="mx-auto block w-full max-w-md rounded-card border border-line object-contain lg:max-w-none lg:max-h-[32rem]"
+            className="mx-auto block max-h-[26rem] w-full rounded-card border border-line object-contain md:max-h-[28rem]"
           />
         </section>
 
@@ -207,7 +207,7 @@ function Home() {
           <ul className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {products.map((product) => (
               <li key={product.id} id={product.id} className="flex flex-col overflow-hidden rounded-card border border-line bg-card">
-                <img src={product.image} alt={product.name} className="h-72 w-full bg-paper object-contain object-center md:h-64 xl:h-72" />
+                <img src={product.image} alt={product.name} className="aspect-[4/5] w-full bg-paper object-contain object-center" />
                 <div className="flex flex-1 flex-col border-t border-line p-5">
                   <p className="text-xs font-semibold tracking-widest text-primary uppercase">{product.note}</p>
                   <h3 className="mt-2 font-serif text-2xl text-ink">{product.name}</h3>
@@ -227,7 +227,7 @@ function Home() {
         </section>
 
         <section id="about" className="border-t border-line bg-card">
-          <div className={`${shell} grid items-center gap-8 py-12 md:py-16 lg:grid-cols-2`}>
+          <div className={`${shell} grid items-center gap-8 py-12 md:grid-cols-2 md:py-16`}>
             <div>
               <h2 className="font-serif text-3xl text-ink">A straightforward shop</h2>
               <p className="mt-3 text-muted">
@@ -242,7 +242,7 @@ function Home() {
             <img
               src="/catalog/headphones-keyboards.jpg"
               alt="AirPods Max and iPad Magic Keyboard boxes on the counter"
-              className="mx-auto block w-full max-w-md rounded-card border border-line lg:max-w-none"
+              className="mx-auto block max-h-80 w-full rounded-card border border-line object-contain md:max-h-96"
             />
           </div>
         </section>
