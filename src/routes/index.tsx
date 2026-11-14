@@ -121,7 +121,7 @@ function Home() {
       </header>
 
       <main id="top">
-        <section className={`${shell} grid items-center gap-8 py-10 md:grid-cols-2 md:py-14 lg:py-16`}>
+        <section className={`${shell} py-10 md:py-14 lg:py-16`}>
           <div>
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">Asaba · City View Mall</p>
             <h1 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
@@ -151,7 +151,7 @@ function Home() {
           <img
             src="/catalog/welcome.jpg"
             alt="AirPods Max on display under the Chukwunweike sign"
-            className="mx-auto block max-h-[26rem] w-full rounded-card border border-line object-contain md:max-h-[28rem]"
+            className="mt-8 block h-auto w-full rounded-card border border-line"
           />
         </section>
 
@@ -227,7 +227,7 @@ function Home() {
         </section>
 
         <section id="about" className="border-t border-line bg-card">
-          <div className={`${shell} grid items-center gap-8 py-12 md:grid-cols-2 md:py-16`}>
+          <div className={`${shell} py-12 md:py-16`}>
             <div>
               <h2 className="font-serif text-3xl text-ink">A straightforward shop</h2>
               <p className="mt-3 text-muted">
@@ -242,7 +242,7 @@ function Home() {
             <img
               src="/catalog/headphones-keyboards.jpg"
               alt="AirPods Max and iPad Magic Keyboard boxes on the counter"
-              className="mx-auto block max-h-80 w-full rounded-card border border-line object-contain md:max-h-96"
+              className="mt-8 block h-auto w-full rounded-card border border-line"
             />
           </div>
         </section>
