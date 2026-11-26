@@ -40,6 +40,14 @@ export const Route = createRootRoute({
       <head>
         <HeadContent />
         <script src="https://analytics.ahrefs.com/analytics.js" data-key="luOTgdqWLGujnqQw/2pyTg" async />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WKVGK3C3" />
       </head>
       <body>
         <PreviewHostBridge />
