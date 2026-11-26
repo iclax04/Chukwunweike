@@ -39,6 +39,7 @@ export const Route = createRootRoute({
     <html lang="en-NG" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script src="https://analytics.ahrefs.com/analytics.js" data-key="luOTgdqWLGujnqQw/2pyTg" async />
       </head>
       <body>
         <PreviewHostBridge />
